@@ -1,0 +1,14 @@
+tools\GeologyWorldgenProbe.java:140: ����: [deprecation] MappedRegistry�е�unfreeze()�ѹ�ʱ
+        root.unfreeze();
+            ^
+1 ������
+PETROLEUM shelf-trap/-3/3 source=-329 13 434 crest=-329 41 434 spill=38 gas-base=40 oil=153 gas=161
+MARKER shelf-trap/-3/3 phase=OIL pos=-336 39 430 persisted-and-fake-checked
+MARKER shelf-trap/-3/3 phase=GAS pos=-335 40 432 persisted-and-fake-checked
+MARKER verified writes=314 chunks=2
+PETROLEUM coal-fracture/-2/-2 source=-168 18 -172 crest=-168 18 -172 spill=17 gas-base=18 oil=0 gas=22
+MARKER coal-fracture/-2/-2 phase=GAS pos=-181 18 -183 persisted-and-fake-checked
+MARKER verified writes=22 chunks=3
+DRY shelf-trap/1/-1 IMMATURE_SOURCE crest=210 47 -37 source=210 19 -37
+SEAL generated markers discarded after simulated cap cut for shelf-trap/-3/3
+PASS rule 8 seed=4217601204

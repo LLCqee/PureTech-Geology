@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "tech_geology:redstone_sandstone",
+    "tech_geology:pyrite",
+    "tech_geology:smithsonite",
+    "tech_geology:native_gold",
+    "tech_geology:cassiterite",
+    "tech_geology:scheelite",
+    "tech_geology:chromite",
+    "tech_geology:spodumene",
+    "tech_geology:fluorite",
+    "tech_geology:mineralized_rock",
+    "tech_geology:lapis_marble",
+    "tech_geology:uraninite"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "tech_geology:block/siltstone_top",
+    "side": "tech_geology:block/siltstone"
+  }
+}

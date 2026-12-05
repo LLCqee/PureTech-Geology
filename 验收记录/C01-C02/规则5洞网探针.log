@@ -1,0 +1,5 @@
+karst karst/-2/-2 region=BASIN exposed=false water=-2147483648 start=-191 28 -173 target=-183 26 -161 return=null chunks=6 volume=2311 width=24 width2=23 pockets=0 dripstone=40
+ocean-mouth fissure/2/0 region=DEEP_OCEAN exposed=true water=62 start=324 40 47 target=342 -49 75 return=333 -45 65 chunks=11 volume=4244 width=17 width2=12 pockets=2218 dripstone=0
+dry-basement fissure/-3/-3 region=UPLIFT exposed=false water=-2147483648 start=-298 -17 -280 target=-332 -49 -335 return=-329 -38 -313 chunks=16 volume=5187 width=25 width2=11 pockets=3272 dripstone=0
+deep-ocean fissure/5/-1 region=DEEP_OCEAN exposed=false water=-47 start=690 -22 -68 target=729 -49 -62 return=714 -46 -56 chunks=8 volume=2952 width=18 width2=12 pockets=1966 dripstone=0
+PASS rule 5 seed=4217601204 regional samples, host masks, layouts and rule 4 replay

@@ -1,0 +1,54 @@
+{
+  "common_full_chunks": 101,
+  "columns": 25856,
+  "counts_normal": {
+    "create:deepslate_zinc_ore": 4485,
+    "create:zinc_ore": 3040,
+    "minecraft:coal_ore": 7429,
+    "minecraft:copper_ore": 7622,
+    "minecraft:deepslate_coal_ore": 97,
+    "minecraft:deepslate_copper_ore": 710,
+    "minecraft:deepslate_gold_ore": 2252,
+    "minecraft:deepslate_iron_ore": 2574,
+    "minecraft:deepslate_redstone_ore": 3468,
+    "minecraft:gold_ore": 537,
+    "minecraft:iron_ore": 5016,
+    "minecraft:raw_copper_block": 17,
+    "minecraft:raw_gold_block": 0,
+    "minecraft:raw_iron_block": 4,
+    "minecraft:redstone_ore": 274
+  },
+  "counts_geology": {
+    "create:deepslate_zinc_ore": 0,
+    "create:zinc_ore": 0,
+    "minecraft:coal_ore": 0,
+    "minecraft:copper_ore": 0,
+    "minecraft:deepslate_coal_ore": 0,
+    "minecraft:deepslate_copper_ore": 0,
+    "minecraft:deepslate_gold_ore": 0,
+    "minecraft:deepslate_iron_ore": 0,
+    "minecraft:deepslate_redstone_ore": 0,
+    "minecraft:gold_ore": 0,
+    "minecraft:iron_ore": 0,
+    "minecraft:raw_copper_block": 0,
+    "minecraft:raw_gold_block": 0,
+    "minecraft:raw_iron_block": 0,
+    "minecraft:redstone_ore": 0
+  },
+  "air_below_y32": {
+    "normal": 114824,
+    "geology": 60597
+  },
+  "max_height_delta": {
+    "WORLD_SURFACE": 19,
+    "OCEAN_FLOOR": 46
+  },
+  "columns_with_height_delta": {
+    "WORLD_SURFACE": 1336,
+    "OCEAN_FLOOR": 1435
+  },
+  "sample_river_and_ocean_biome_sections": {
+    "minecraft:river": 639,
+    "minecraft:ocean": 569
+  }
+}

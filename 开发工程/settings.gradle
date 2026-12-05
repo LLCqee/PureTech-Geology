@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        maven { name = 'MinecraftCompileFallback'; url = uri('local-maven'); content { includeModule 'net.neoforged', 'minecraft-dependencies' } }
+        maven { name = 'CreeperHostMirror'; url = 'https://maven.creeperhost.net/' }
+        maven { name = 'NeoForgeOfficial'; url = 'https://maven.neoforged.net/releases/' }
+        maven { name = 'MinecraftLibraries'; url = 'https://libraries.minecraft.net/' }
+        maven { name = 'Parchment'; url = 'https://maven.parchmentmc.org/' }
+        mavenCentral()
+    }
+}

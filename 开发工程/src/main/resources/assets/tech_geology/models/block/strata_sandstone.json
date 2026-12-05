@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "tech_geology:block/strata_sandstone",
+    "end": "tech_geology:block/strata_sandstone_top"
+  }
+}

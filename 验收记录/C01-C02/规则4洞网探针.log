@@ -1,0 +1,8 @@
+KARST karst/-1/-1 dry=true mouth=-227 64 -44 target=-169 28 -44 return=null chunks=7 volume=1120 widthZ=15 wide=261 reachable=335
+CARVERS karst/-1/-1 chunks=7 verified-written=1120
+FISSURE fissure/-1/-1 dry=true mouth=-238 63 -200 target=-33 -52 -169 return=-51 -52 -167 chunks=17 volume=2905 widthZ=10 wide=0 reachable=704
+CARVERS fissure/-1/-1 chunks=17 verified-written=2905
+FISSURE fissure/0/0 dry=false mouth=237 44 84 target=32 -51 52 return=50 -51 60 chunks=17 volume=2905 widthZ=10 wide=0 reachable=2905
+CARVERS fissure/0/0 chunks=17 verified-written=2905
+granite control=-384 44 -578 province=UPLIFT no-karst-cell=-2,-3
+PASS seed=4217601204 three networks + granite control + independent random-state replay

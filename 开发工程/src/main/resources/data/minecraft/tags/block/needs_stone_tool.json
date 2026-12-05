@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tech_geology:hematite",
+    "tech_geology:goethite",
+    "tech_geology:malachite",
+    "tech_geology:gibbsite",
+    "tech_geology:lignite",
+    "tech_geology:graphite",
+    "tech_geology:magnetite",
+    "tech_geology:chalcopyrite",
+    "tech_geology:sphalerite",
+    "tech_geology:galena",
+    "tech_geology:pentlandite"
+  ]
+}

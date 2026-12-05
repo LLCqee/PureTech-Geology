@@ -1,0 +1,87 @@
+Picked up JAVA_TOOL_OPTIONS: -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=18790
+Calculating task graph as no cached configuration is available for tasks: runClient
+
+> Configure project :
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Minecraft Libraries' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Minecraft Libraries' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Meta' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Meta' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'NeoForged Releases' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+
+> Task :generateModMetadata UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :writeClientLegacyClasspath
+
+> Task :downloadAssets
+Picked up JAVA_TOOL_OPTIONS: -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=18790
+Loaded 145 artifacts from G:\File\Tech\...\....\build\tmp\downloadAssets\nfrt_artifact_manifest.properties
+Downloading asset index 17
+Using Minecraft asset root: C:\Users\DELL\.gradle\caches\neoformruntime\assets
+  DL    https://piston-meta.mojang.com/v1/packages/6f45ea829e0722691d5758ae0e330d6ad10f4734/17.json
+100/3890 downloads
+200/3890 downloads
+300/3890 downloads
+400/3890 downloads
+500/3890 downloads
+600/3890 downloads
+700/3890 downloads
+800/3890 downloads
+900/3890 downloads
+1000/3890 downloads
+1100/3890 downloads
+1200/3890 downloads
+1300/3890 downloads
+1400/3890 downloads
+1500/3890 downloads
+1600/3890 downloads
+1700/3890 downloads
+1800/3890 downloads
+1900/3890 downloads
+2000/3890 downloads
+2100/3890 downloads
+2200/3890 downloads
+2300/3890 downloads
+2400/3890 downloads
+2500/3890 downloads
+2600/3890 downloads
+2700/3890 downloads
+2800/3890 downloads
+2900/3890 downloads
+3000/3890 downloads
+3100/3890 downloads
+3200/3890 downloads
+3300/3890 downloads
+3400/3890 downloads
+3500/3890 downloads
+3600/3890 downloads
+3700/3890 downloads
+3800/3890 downloads
+
+> Task :downloadAssets FAILED
+
+[Incubating] Problems report is available at: file:///G:/File/Tech/%E5%9C%B0%E8%B4%A8%E5%AD%A6/%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':downloadAssets'.
+> Process 'command 'G:\File\Tech\tools\jdk-21.0.13.1+2\bin\java.exe'' finished with non-zero exit value -1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 4m 8s
+6 actionable tasks: 2 executed, 4 up-to-date
+Configuration cache entry stored.

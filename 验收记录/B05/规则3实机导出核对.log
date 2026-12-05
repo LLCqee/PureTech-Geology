@@ -1,0 +1,25 @@
+EXPORT bore-14233552722695639162 actual plane=bore start=36,-64,66 end=36,319,66 step=1 coordinates=absolute 14 not_loaded 0
+EXPORT bore-6276336184497487369 predicted plane=bore start=36,-64,66 end=36,319,66 step=1 coordinates=absolute 12 not_loaded 0
+EXPORT xy-11799373672555020007 actual plane=xy start=8,-64,72 end=39,79,72 step=1 coordinates=absolute 4608 not_loaded 0
+CODES [('tech_geology:gneiss', '#70838a'), ('minecraft:granite', '#b1817c'), ('tech_geology:shale', '#667875'), ('minecraft:water', '#497da7')]
+EXPORT xy-14463045420936741224 predicted plane=xy start=-128,-64,72 end=288,92,72 step=4 coordinates=absolute 4200 not_loaded 0
+CODES [('WATER', '#497da7')]
+EXPORT xy-18388118917557845127 actual plane=xy start=152,-64,72 end=184,79,72 step=1 coordinates=absolute 4752 not_loaded 0
+CODES [('tech_geology:gneiss', '#70838a'), ('tech_geology:gabbro', '#414c43'), ('tech_geology:shale', '#667875'), ('minecraft:water', '#497da7')]
+EXPORT xz-4884142355157042480 actual plane=xz start=16,-48,64 end=47,-48,87 step=1 coordinates=absolute 768 not_loaded 0
+CODES [('tech_geology:gneiss', '#70838a'), ('minecraft:granite', '#b1817c')]
+BORE {-64: 'minecraft:bedrock', -48: 'minecraft:granite', -32: 'minecraft:granite', -16: 'tech_geology:gneiss', 46: 'minecraft:gravel', 47: 'minecraft:water', 55: 'minecraft:water', 62: 'minecraft:water', 63: 'minecraft:air'}
+BORE {-64: 'BEDROCK', -48: 'GRANITE', -32: 'GRANITE', -16: 'GNEISS', 46: 'SHALE', 47: 'WATER', 55: 'WATER', 62: 'WATER', 63: 'AIR'}
+LEFT
+LINE -48 [('8', '39', 'minecraft:granite')]
+LINE -32 [('8', '37', 'minecraft:granite'), ('38', '39', 'tech_geology:gneiss')]
+LINE -16 [('8', '39', 'tech_geology:gneiss')]
+LINE -64 [('8', '39', 'minecraft:bedrock')]
+RIGHT
+LINE -48 [('152', '184', 'tech_geology:gabbro')]
+LINE -32 [('152', '184', 'tech_geology:gabbro')]
+LINE -16 [('152', '184', 'tech_geology:gabbro')]
+LINE -64 [('152', '184', 'minecraft:bedrock')]
+INTERSECTION 24 match; bottom columns 65
+PREVIEW PROVINCES Counter({'UPLIFT': 1240, 'SLOPE': 1240, 'SHELF': 960, 'DEEP_OCEAN': 760})
+PREVIEW FIRST OCEAN [(-16, ['140']), (-32, ['140']), (-48, ['136'])]

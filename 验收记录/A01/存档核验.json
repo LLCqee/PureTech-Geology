@@ -1,0 +1,30 @@
+{
+  "name": "Geology A01 Baseline",
+  "seed": 4217601204,
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "spawn": [
+    -32,
+    76,
+    32
+  ],
+  "player_pos": [
+    -31.5,
+    76.0,
+    32.5
+  ],
+  "dimensions": {
+    "minecraft:overworld": {
+      "generator": "minecraft:noise",
+      "settings": "minecraft:overworld"
+    },
+    "minecraft:the_nether": {
+      "generator": "minecraft:noise",
+      "settings": "minecraft:nether"
+    },
+    "minecraft:the_end": {
+      "generator": "minecraft:noise",
+      "settings": "minecraft:end"
+    }
+  }
+}

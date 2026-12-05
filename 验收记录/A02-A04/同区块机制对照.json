@@ -1,0 +1,256 @@
+{
+  "shared_chunks": 96,
+  "metrics": {
+    "normal": {
+      "air_below_y32": 111873,
+      "create:zinc_ore": 2902,
+      "minecraft:iron_ore": 4776,
+      "minecraft:raw_copper_block": 12,
+      "minecraft:raw_iron_block": 4,
+      "land": {
+        "columns": 15504,
+        "height_exact": 15504,
+        "height_within_two": 15504,
+        "height_delta_p95": 0,
+        "height_delta_max": 0
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 5168,
+        "height_within_two": 5168,
+        "height_delta_p95": 0,
+        "height_delta_max": 0
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 3904,
+        "height_within_two": 3904,
+        "height_delta_p95": 0,
+        "height_delta_max": 0
+      }
+    },
+    "geology": {
+      "air_below_y32": 29961,
+      "create:zinc_ore": 0,
+      "minecraft:iron_ore": 0,
+      "minecraft:raw_copper_block": 0,
+      "minecraft:raw_iron_block": 0,
+      "land": {
+        "columns": 15504,
+        "height_exact": 11614,
+        "height_within_two": 12837,
+        "height_delta_p95": 9,
+        "height_delta_max": 48
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 4179,
+        "height_within_two": 4984,
+        "height_delta_p95": 2,
+        "height_delta_max": 6
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 1885,
+        "height_within_two": 3022,
+        "height_delta_p95": 35,
+        "height_delta_max": 50
+      }
+    },
+    "carvers": {
+      "air_below_y32": 82732,
+      "create:zinc_ore": 0,
+      "minecraft:iron_ore": 0,
+      "minecraft:raw_copper_block": 0,
+      "minecraft:raw_iron_block": 0,
+      "land": {
+        "columns": 15504,
+        "height_exact": 11623,
+        "height_within_two": 12768,
+        "height_delta_p95": 10,
+        "height_delta_max": 48
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 4198,
+        "height_within_two": 4985,
+        "height_delta_p95": 2,
+        "height_delta_max": 6
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 1927,
+        "height_within_two": 3053,
+        "height_delta_p95": 35,
+        "height_delta_max": 50
+      }
+    },
+    "features": {
+      "air_below_y32": 31390,
+      "create:zinc_ore": 3145,
+      "minecraft:iron_ore": 5301,
+      "minecraft:raw_copper_block": 0,
+      "minecraft:raw_iron_block": 0,
+      "land": {
+        "columns": 15504,
+        "height_exact": 11678,
+        "height_within_two": 12901,
+        "height_delta_p95": 9,
+        "height_delta_max": 48
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 4179,
+        "height_within_two": 4984,
+        "height_delta_p95": 2,
+        "height_delta_max": 6
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 1885,
+        "height_within_two": 3022,
+        "height_delta_p95": 35,
+        "height_delta_max": 50
+      }
+    },
+    "noise": {
+      "air_below_y32": 57921,
+      "create:zinc_ore": 0,
+      "minecraft:iron_ore": 0,
+      "minecraft:raw_copper_block": 0,
+      "minecraft:raw_iron_block": 0,
+      "land": {
+        "columns": 15504,
+        "height_exact": 14156,
+        "height_within_two": 14422,
+        "height_delta_p95": 5,
+        "height_delta_max": 14
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 5142,
+        "height_within_two": 5160,
+        "height_delta_p95": 0,
+        "height_delta_max": 10
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 3843,
+        "height_within_two": 3858,
+        "height_delta_p95": 0,
+        "height_delta_max": 46
+      }
+    },
+    "veins": {
+      "air_below_y32": 29988,
+      "create:zinc_ore": 0,
+      "minecraft:iron_ore": 0,
+      "minecraft:raw_copper_block": 13,
+      "minecraft:raw_iron_block": 4,
+      "land": {
+        "columns": 15504,
+        "height_exact": 11610,
+        "height_within_two": 12831,
+        "height_delta_p95": 9,
+        "height_delta_max": 48
+      },
+      "river": {
+        "columns": 5168,
+        "height_exact": 4179,
+        "height_within_two": 4984,
+        "height_delta_p95": 2,
+        "height_delta_max": 6
+      },
+      "ocean": {
+        "columns": 3904,
+        "height_exact": 1885,
+        "height_within_two": 3022,
+        "height_delta_p95": 35,
+        "height_delta_max": 50
+      }
+    }
+  },
+  "ocean_extreme_columns": 220,
+  "ocean_examples": [
+    {
+      "x": 29,
+      "z": 66,
+      "normal_floor_y": -3,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 28,
+      "z": 67,
+      "normal_floor_y": -3,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 28,
+      "z": 68,
+      "normal_floor_y": -3,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 26,
+      "z": 67,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 27,
+      "z": 67,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 29,
+      "z": 67,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 30,
+      "z": 67,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 26,
+      "z": 68,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 27,
+      "z": 68,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    },
+    {
+      "x": 29,
+      "z": 68,
+      "normal_floor_y": -2,
+      "geology_floor_y": 47,
+      "normal_surface_y": 62,
+      "geology_surface_y": 62
+    }
+  ]
+}

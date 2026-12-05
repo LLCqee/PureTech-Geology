@@ -1,0 +1,22 @@
+CAVE karst/-2/-2 before=2311 after=6775 start=-194 27 -177 focus=-183 24 -161 farSide=null exposed=false water=-2147483648 clearance=13 local-width=31 limestone=6453 spill=322
+CARVED KARST dripstone-blocks=352 pointed-dripstone=163
+CAVE fissure/-3/-3 before=5187 after=7685 start=-295 -17 -274 focus=-336 -51 -340 farSide=-332 -39 -313 exposed=false water=-2147483648 clearance=11 local-width=14 limestone=0 spill=0
+CAVE fissure/2/0 before=4244 after=6088 start=324 40 46 focus=346 -49 76 farSide=335 -45 64 exposed=true water=62 clearance=12 local-width=14 limestone=0 spill=0
+CAVE fissure/5/-1 before=2952 after=4838 start=686 -19 -65 focus=732 -48 -74 farSide=717 -43 -78 exposed=false water=-46 clearance=10 local-width=14 limestone=0 spill=0
+DEPOSIT URANINITE pos=-10 61 42 host=SANDSTONE layer=lower-sandstone body=uranium/-1/0 fault=0
+DEPOSIT GALENA pos=-47 10 -48 host=GNEISS layer=continental-basement body=lead-zinc/fault/0/-1/7b75a2f2686a5a45 fault=0
+DEPOSIT QUARTZ_BLOCK pos=-47 30 -42 host=GNEISS layer=continental-basement body=lead-zinc/fault/0/-1/7b75a2f2686a5a45 fault=12
+DEPOSIT SPHALERITE pos=-23 24 -42 host=GNEISS layer=continental-basement body=lead-zinc/fault/0/-1/7b75a2f2686a5a45 fault=0
+DEPOSIT REDSTONE_SANDSTONE pos=35 49 -35 host=SANDSTONE layer=lower-sandstone body=redstone/-1/-1 fault=0
+DEPOSIT HEMATITE pos=0 43 94 host=SILTSTONE layer=upper-silt body=iron/0/0 fault=0
+DEPOSIT BITUMINOUS_COAL pos=66 20 -157 host=SHALE layer=lower-shale body=coal/0/-2 fault=0
+DEPOSIT LIGNITE pos=-149 23 11 host=SHALE layer=lower-shale body=coal/-2/0 fault=0
+DEPOSIT PYRITE pos=30 5 341 host=GNEISS layer=continental-basement body=copper/mafic/0/0/63230fb1bd3f5c15 fault=0
+DEPOSIT CHALCOPYRITE pos=30 -3 341 host=GABBRO layer=mafic-intrusion body=copper/mafic/0/0/63230fb1bd3f5c15 fault=0
+DEPOSIT PENTLANDITE pos=-9 -34 378 host=GABBRO layer=mafic-intrusion body=nickel/mafic/0/0/63230fb1bd3f5c15 fault=0
+DEPOSIT MAGNETITE pos=-9 6 390 host=GABBRO layer=mafic-intrusion body=copper/mafic/0/0/63230fb1bd3f5c15 fault=0
+TOGGLES and chunk ownership checked points=41876
+COAL parting=64 21 -151 body=coal/0/-2 paired-shift=8 preserved
+NICKEL exposure=-22 -37 429 adjacent-cave=-23 -37 429 body=nickel/mafic/0/0/63230fb1bd3f5c15
+WRITES checked all 12 selected minerals and protected voids and bedrock in 10 chunks
+PASS rule 6 seed=4217601204

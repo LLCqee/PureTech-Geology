@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "tech_geology:block/slate",
+    "end": "tech_geology:block/slate_top"
+  }
+}

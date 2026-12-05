@@ -1,0 +1,37 @@
+Calculating task graph as no cached configuration is available for tasks: runClient
+
+> Configure project :
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Minecraft Libraries' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Minecraft Libraries' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Meta' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'Mojang Meta' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+Build was configured to prefer settings repositories over project repositories but repository 'NeoForged Releases' was added by plugin class 'net.neoforged.moddevgradle.internal.RepositoriesPlugin'
+
+1 problem was found storing the configuration cache.
+- Task `:prepareClientRun` of type `net.neoforged.moddevgradle.internal.PrepareRun`: error writing value of type 'org.gradle.api.internal.file.collections.DefaultConfigurableFileCollection'
+
+See the complete report at file:///G:/File/Tech/%E5%9C%B0%E8%B4%A8%E5%AD%A6/%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B/build/reports/configuration-cache/1efv6c8mbv95hekuv20nhzn4j/d5imnjd4zogc2a4e0jek18g7l/configuration-cache-report.html
+
+[Incubating] Problems report is available at: file:///G:/File/Tech/%E5%9C%B0%E8%B4%A8%E5%AD%A6/%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Configuration cache state could not be cached: field `__runTypeTemplatesSource__` of task `:prepareClientRun` of type `net.neoforged.moddevgradle.internal.PrepareRun`: error writing value of type 'org.gradle.api.internal.file.collections.DefaultConfigurableFileCollection'
+> Could not resolve all files for configuration ':neoForgeConfigOnly'.
+   > Could not download neoforge-21.1.268-moddev-config.json (net.neoforged:neoforge:21.1.268): No cached version available for offline mode
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 6s
+Configuration cache entry discarded due to serialization error.
